@@ -1,0 +1,84 @@
+{
+  "name": "fileviewer",
+  "displayName": "File Viewer",
+  "description": "A React Native component for viewing different types of files with support for images, text, PDFs, videos, and audio.",
+  "iconUrl": "icon.svg",
+  "webSupport": true,
+  "props": {
+    "fileUri": {
+      "name": "fileUri",
+      "displayName": "File URI",
+      "description": "URI of the file to display.",
+      "type": "string"
+    },
+    "fileName": {
+      "name": "fileName",
+      "displayName": "File Name",
+      "description": "Name of the file to display.",
+      "type": "string",
+      "defaultValue": "Untitled File"
+    },
+    "fileType": {
+      "name": "fileType",
+      "displayName": "File Type",
+      "description": "Type of file to display (image, text, pdf, video, audio, unknown).",
+      "type": "string",
+      "defaultValue": "unknown"
+    },
+    "width": {
+      "name": "width",
+      "displayName": "Width",
+      "description": "Width of the viewer in pixels.",
+      "type": "number",
+      "defaultValue": 300
+    },
+    "height": {
+      "name": "height",
+      "displayName": "Height",
+      "description": "Height of the viewer in pixels.",
+      "type": "number",
+      "defaultValue": 400
+    },
+    "showFileName": {
+      "name": "showFileName",
+      "displayName": "Show File Name",
+      "description": "Whether to display the file name above the viewer.",
+      "type": "boolean",
+      "defaultValue": true
+    },
+    "showFileInfo": {
+      "name": "showFileInfo",
+      "displayName": "Show File Info",
+      "description": "Whether to display file information below the viewer.",
+      "type": "boolean",
+      "defaultValue": true
+    },
+    "style": {
+      "name": "style",
+      "displayName": "Style",
+      "description": "Custom style for the file viewer container.",
+      "type": "object"
+    }
+  },
+  "events": {
+    "onFileLoad": {
+      "name": "onFileLoad",
+      "displayName": "On File Load",
+      "description": "Callback when file is successfully loaded. Returns file information.",
+      "type": "object"
+    },
+    "onFileError": {
+      "name": "onFileError",
+      "displayName": "On File Error",
+      "description": "Callback when file fails to load. Returns error message.",
+      "type": "object"
+    },
+    "onFileDownload": {
+      "name": "onFileDownload",
+      "displayName": "On File Download",
+      "description": "Callback when download button is pressed.",
+      "type": "object"
+    }
+  },
+  "styles": {}
+} 
